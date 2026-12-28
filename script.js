@@ -133,13 +133,31 @@ function initCurrencySwitch() {
 
     priceCards.forEach((card) => {
       const amountEl = card.querySelector('.price-card__amount');
+      const oldEl = card.querySelector('.price-card__old');
+      const saveEl = card.querySelector('.price-card__save');
+      const unitEl = card.querySelector('.price-card__unit');
       const linkEl = card.querySelector('[data-tariff-name]');
       if (!amountEl) return;
 
-      const priceAttr = currency === 'crypto' ? 'data-price-crypto' : 'data-price-kzt';
-      const priceText = amountEl.getAttribute(priceAttr);
+      const suffix = currency === 'crypto' ? 'crypto' : 'kzt';
+      const priceText = amountEl.getAttribute(`data-price-${suffix}`);
       if (priceText) {
         amountEl.textContent = priceText;
+      }
+
+      if (oldEl) {
+        const oldText = oldEl.getAttribute(`data-old-${suffix}`);
+        if (oldText) oldEl.textContent = oldText;
+      }
+
+      if (saveEl) {
+        const saveText = saveEl.getAttribute(`data-save-${suffix}`);
+        if (saveText) saveEl.textContent = saveText;
+      }
+
+      if (unitEl) {
+        const unitText = unitEl.getAttribute(`data-unit-${suffix}`);
+        if (unitText) unitEl.textContent = unitText;
       }
 
       if (linkEl && priceText) {
