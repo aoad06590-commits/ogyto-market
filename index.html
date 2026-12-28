@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ogyto.market — Дизайн карточек WB/Ozon и превью для YouTube</title>
+  <meta
+    name="description"
+    content="Продающий дизайн карточек товаров для Wildberries и Ozon и кликабельные превью для YouTube. Рост CTR до ×3.2, срок от 24 часов. Заказ в Telegram @ogyto."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Glows -->
+  <div class="bg-glow bg-glow--violet" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--lime" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container header__inner">
+      <a href="#top" class="logo" aria-label="ogyto.market — наверх">
+        <span class="logo__dot" aria-hidden="true"></span>
+        <span>ogyto<span class="logo__accent">.market</span></span>
+      </a>
+
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#cases" class="nav__link">Кейсы</a>
+        <a href="#pricing" class="nav__link">Тарифы</a>
+      </nav>
+
+      <a
+        href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B2%D1%8C%D1%8E."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn--sm btn--tg header__cta"
+        data-tg-message="Привет! Хочу обсудить дизайн карточки или превью."
+      >
+        <svg class="icon-tg" viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+          <path d="M21.4 4.2L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 11-6.9c.5-.3 1-.1.6.2l-8.9 8-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.3-1.5z" fill="currentColor"/>
+        </svg>
+        <span>Telegram</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <div class="eyebrow">
+            <span class="eyebrow__pulse" aria-hidden="true"></span>
+            Дизайн для WB / Ozon и YouTube
+          </div>
+
+          <h1 class="hero__title">
+            Карточки и превью, на которые <span class="text-gradient">хочется кликнуть</span>
+          </h1>
+
+          <p class="hero__subtitle">
+            Оформляю товары для маркетплейсов и кликабельные обложки для YouTube. Усиливаю CTR, выделяю продукт в выдаче и превращаю показы в заказы и просмотры.
+          </p>
+
+          <div class="hero__actions">
+            <a
+              href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BE%D0%B1%D1%81%D1%83%D0%B4%D0%B8%D1%82%D1%8C%20%D0%BF%D1%80%D0%BE%D0%B5%D0%BA%D1%82%20%D0%BF%D0%BE%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%D1%83."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary btn--lg"
+              data-tg-message="Привет! Хочу обсудить проект по дизайну."
+            >
+              <svg class="icon-tg" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                <path d="M21.4 4.2L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 11-6.9c.5-.3 1-.1.6.2l-8.9 8-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.3-1.5z" fill="currentColor"/>
+              </svg>
+              <span>Обсудить проект в Telegram</span>
+            </a>
+
+            <a href="#cases" class="btn btn--ghost btn--lg">
+              Смотреть кейсы
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 5v14M5 12l7 7 7-7"/>
+              </svg>
+            </a>
+          </div>
+
+          <div class="hero__stats" role="list">
+            <div class="stat-item" role="listitem">
+              <div class="stat-item__value">до ×3.2</div>
+              <div class="stat-item__label">средний рост CTR</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="stat-item__value">от 24 ч</div>
+              <div class="stat-item__label">срок выполнения</div>
+            </div>
+            <div class="stat-item" role="listitem">
+              <div class="stat-item__value">WB / Ozon / YT</div>
+              <div class="stat-item__label">адаптация под площадки</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__showcase" aria-label="Примеры работ">
+          <div class="showcase__glow" aria-hidden="true"></div>
+
+          <figure class="showcase-card showcase-card--mp">
+            <img
+              src="assets/card-headphones-after.jpg"
+              alt="Карточка товара для маркетплейса: беспроводные наушники с инфографикой ANC, 40 часов, Bluetooth 5.3"
+              loading="eager"
+            />
+            <figcaption class="showcase-badge showcase-badge--lime">
+              <span>WB / Ozon</span>
+              <strong>CTR 8.1%</strong>
+            </figcaption>
+          </figure>
+
+          <figure class="showcase-card showcase-card--yt">
+            <img
+              src="assets/yt-trading-after.webp"
+              alt="Превью для YouTube на тему трейдинга и финансов с акцентом на росте +$12,400"
+              loading="eager"
+            />
+            <figcaption class="showcase-badge showcase-badge--violet">
+              <span>YouTube</span>
+              <strong>CTR 9.4%</strong>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before / After Cases -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section__head">
+          <div>
+            <p class="section__kicker">Портфолио</p>
+            <h2 class="section__title">Кейсы «Было → Стало»</h2>
+            <p class="section__desc">
+              Потяните ползунок влево или вправо, чтобы сравнить исходный вариант и готовый дизайн.
+            </p>
+          </div>
+
+          <div class="filters" role="group" aria-label="Фильтр кейсов">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">Все</button>
+            <button type="button" class="filter-btn" data-filter="marketplaces" aria-pressed="false">Маркетплейсы</button>
+            <button type="button" class="filter-btn" data-filter="youtube" aria-pressed="false">YouTube</button>
+          </div>
+        </div>
+
+        <div class="cases-list">
+          <!-- Case 1: Marketplaces -->
+          <article class="case-card" data-category="marketplaces">
+            <div class="case-card__media">
+              <div
+                class="compare-slider compare-slider--portrait"
+                style="--pos: 50%;"
+                role="slider"
+                tabindex="0"
+                aria-label="Сравнение карточки беспроводных наушников: Было и Стало"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="50"
+              >
+                <!-- After (base layer) -->
+                <img
+                  src="assets/card-headphones-after.jpg"
+                  alt="Стало: премиальная карточка беспроводных наушников с инфографикой"
+                  class="compare-slider__img compare-slider__img--after"
+                  draggable="false"
+                />
+                <!-- Before (clipped top layer) -->
+                <div class="compare-slider__before-wrap">
+                  <img
+                    src="assets/card-headphones-before.jpg"
+                    alt="Было: простая невыразительная карточка беспроводных наушников"
+                    class="compare-slider__img compare-slider__img--before"
+                    draggable="false"
+                  />
+                </div>
+
+                <span class="compare-label compare-label--before" aria-hidden="true">БЫЛО</span>
+                <span class="compare-label compare-label--after" aria-hidden="true">СТАЛО</span>
+
+                <div class="compare-slider__divider" aria-hidden="true">
+                  <div class="compare-slider__handle">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <p class="compare-hint">← Потяните шторку для сравнения →</p>
+            </div>
+
+            <div class="case-card__info">
+              <div class="case-card__tags">
+                <span class="tag tag--violet">WB / Ozon</span>
+                <span class="tag tag--lime">CTR 2.4% → 8.1%</span>
+              </div>
+
+              <h3 class="case-card__title">Беспроводные наушники</h3>
+              <p class="case-card__lead">
+                Переупаковали главный слайд так, чтобы ключевые преимущества считывались за 1 секунду прямо в мобильной выдаче маркетплейса.
+              </p>
+
+              <div class="case-changes">
+                <p class="case-changes__heading">Что изменили</p>
+                <ul class="check-list">
+                  <li>
+                    <span class="check-list__icon" aria-hidden="true">✓</span>
+                    <span>Вынесли главные УТП в чистые плашки: <strong>ANC шумоподавление</strong>, <strong>40 часов работы</strong> и <strong>Bluetooth 5.3</strong>.</span>
+                  </li>
+                  <li>
+                    <span class="check-list__icon" aria-hidden="true">✓</span>
+                    <span>Добавили студийный контраст, мягкую глубину тени и акцентный бейдж <strong>«ХИТ»</strong>, который цепляет взгляд в ленте.</span>
+                  </li>
+                  <li>
+                    <span class="check-list__icon" aria-hidden="true">✓</span>
+                    <span>Увеличили заголовок и выстроили чёткую иерархию — карточка уверенно читается даже на экране миниатюры.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="case-card__footer">
+                <div class="case-metric">
+                  <span class="case-metric__num">+237%</span>
+                  <span class="case-metric__text">рост кликабельности в выдаче</span>
+                </div>
+                <a
+                  href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D1%83%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0%20%D0%BA%D0%B0%D0%BA%20%D0%B2%20%D0%BA%D0%B5%D0%B9%D1%81%D0%B5%20%C2%AB%D0%91%D0%B5%D1%81%D0%BF%D1%80%D0%BE%D0%B2%D0%BE%D0%B4%D0%BD%D1%8B%D0%B5%20%D0%BD%D0%B0%D1%83%D1%88%D0%BD%D0%B8%D0%BA%D0%B8%C2%BB."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary"
+                  data-tg-message="Привет! Хочу заказать карточку товара как в кейсе «Беспроводные наушники»."
+                >
+                  Хочу такую карточку
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 2: YouTube -->
+          <article class="case-card case-card--wide" data-category="youtube">
+            <div class="case-card__media">
+              <div
+                class="compare-slider compare-slider--landscape"
+                style="--pos: 50%;"
+                role="slider"
+                tabindex="0"
+                aria-label="Сравнение YouTube превью Трейдинг и Финансы: Было и Стало"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="50"
+              >
+                <!-- After (base layer) -->
+                <img
+                  src="assets/yt-trading-after.webp"
+                  alt="Стало: яркое кинематографичное YouTube превью с графиком +$12,400"
+                  class="compare-slider__img compare-slider__img--after"
+                  draggable="false"
+                />
+                <!-- Before (clipped top layer) -->
+                <div class="compare-slider__before-wrap">
+                  <img
+                    src="assets/yt-trading-before.jpg"
+                    alt="Было: тусклое YouTube превью без акцента и контраста"
+                    class="compare-slider__img compare-slider__img--before"
+                    draggable="false"
+                  />
+                </div>
+
+                <span class="compare-label compare-label--before" aria-hidden="true">БЫЛО</span>
+                <span class="compare-label compare-label--after" aria-hidden="true">СТАЛО</span>
+
+                <div class="compare-slider__divider" aria-hidden="true">
+                  <div class="compare-slider__handle">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M9 18l-6-6 6-6M15 6l6 6-6 6"/>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+              <p class="compare-hint">← Потяните шторку для сравнения →</p>
+            </div>
+
+            <div class="case-card__info">
+              <div class="case-card__tags">
+                <span class="tag tag--violet">YouTube</span>
+                <span class="tag tag--lime">CTR 3.1% → 9.4%</span>
+              </div>
+
+              <h3 class="case-card__title">Трейдинг и финансы</h3>
+              <p class="case-card__lead">
+                Превратили тусклый кадр в обложку с историей и эмоцией, которая моментально выделяется в рекомендациях YouTube и вызывает желание нажать.
+              </p>
+
+              <div class="case-changes">
+                <p class="case-changes__heading">Что изменили</p>
+                <ul class="check-list">
+                  <li>
+                    <span class="check-list__icon" aria-hidden="true">✓</span>
+                    <span>Сделали мгновенный фокус на результате <strong>+$12,400 ↑</strong>, ярком зелёном графике и уверенной эмоции героя.</span>
+                  </li>
+                  <li>
+                    <span class="check-list__icon" aria-hidden="true">✓</span>
+                    <span>Настроили кинематографичный тёплый свет, контровое свечение и глубину фона — обложка выглядит как постер.</span>
+                  </li>
+                  <li>
+                    <span class="check-list__icon" aria-hidden="true">✓</span>
+                    <span>Собрали чистую композицию без перегруза текстом: динамика купюр и контрастный экран работают даже на телефоне.</span>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="case-card__footer">
+                <div class="case-metric">
+                  <span class="case-metric__num">×3.0</span>
+                  <span class="case-metric__text">рост CTR в рекомендациях</span>
+                </div>
+                <a
+                  href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%BF%D1%80%D0%B5%D0%B2%D1%8C%D1%8E%20YouTube%20%D0%BA%D0%B0%D0%BA%20%D0%B2%20%D0%BA%D0%B5%D0%B9%D1%81%D0%B5%20%C2%AB%D0%A2%D1%80%D0%B5%D0%B9%D0%B4%D0%B8%D0%BD%D0%B3%20%D0%B8%20%D1%84%D0%B8%D0%BD%D0%B0%D0%BD%D1%81%D1%8B%C2%BB."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary"
+                  data-tg-message="Привет! Хочу заказать превью YouTube как в кейсе «Трейдинг и финансы»."
+                >
+                  Хочу такое превью
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section section--pricing" id="pricing">
+      <div class="container">
+        <div class="section__head section__head--center">
+          <p class="section__kicker">Прозрачная стоимость</p>
+          <h2 class="section__title">Услуги и тарифы</h2>
+          <p class="section__desc">
+            Фиксированные сроки, понятный результат и быстрая связь напрямую без лишних менеджеров.
+          </p>
+
+          <div class="filters currency-switch" role="group" aria-label="Выбор валюты оплаты">
+            <button type="button" class="filter-btn is-active" data-currency="kzt" aria-pressed="true">Тенге (₸)</button>
+            <button type="button" class="filter-btn" data-currency="crypto" aria-pressed="false">Крипта (USDT)</button>
+          </div>
+        </div>
+
+        <div class="pricing-grid">
+          <!-- Tier 1 -->
+          <article class="price-card">
+            <div class="price-card__head">
+              <p class="price-card__label">Для блогеров и каналов</p>
+              <h3 class="price-card__title">Превью YouTube</h3>
+              <div class="price-card__price">
+                <span class="price-card__from">от</span>
+                <span class="price-card__amount" data-price-kzt="8 500 ₸" data-price-crypto="15 USDT">8 500 ₸</span>
+              </div>
+            </div>
+
+            <ul class="price-card__features">
+              <li>Анализ конкурентов и заголовка ролика</li>
+              <li>Кликабельная композиция и цветокоррекция</li>
+              <li>2 круга правок бесплатно</li>
+              <li>Готовый файл за 24 часа в 16:9 (Full HD)</li>
+            </ul>
+
+            <a
+              href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9F%D1%80%D0%B5%D0%B2%D1%8C%D1%8E%20YouTube%C2%BB%20(%D0%BE%D1%82%208%20500%20%E2%82%B8%2C%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%20%D0%B2%20%D1%82%D0%B5%D0%BD%D0%B3%D0%B5)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline price-card__btn"
+              data-tariff-name="Превью YouTube"
+            >
+              Заказать в Telegram
+            </a>
+          </article>
+
+          <!-- Tier 2 -->
+          <article class="price-card">
+            <div class="price-card__head">
+              <p class="price-card__label">Для селлеров маркетплейсов</p>
+              <h3 class="price-card__title">Карточка товара WB / Ozon</h3>
+              <div class="price-card__price">
+                <span class="price-card__from">от</span>
+                <span class="price-card__amount" data-price-kzt="14 000 ₸" data-price-crypto="25 USDT">14 000 ₸</span>
+              </div>
+            </div>
+
+            <ul class="price-card__features">
+              <li>Анализ топ-выдачи в вашей категории</li>
+              <li>Главный слайд + инфографика ключевых УТП</li>
+              <li>Подготовка точно под требования WB / Ozon</li>
+              <li>2 круга правок и срок 1–2 дня</li>
+            </ul>
+
+            <a
+              href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9A%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D0%B0%20%D1%82%D0%BE%D0%B2%D0%B0%D1%80%D0%B0%20WB%20%2F%20Ozon%C2%BB%20(%D0%BE%D1%82%2014%20000%20%E2%82%B8%2C%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%20%D0%B2%20%D1%82%D0%B5%D0%BD%D0%B3%D0%B5)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--outline price-card__btn"
+              data-tariff-name="Карточка товара WB / Ozon"
+            >
+              Заказать в Telegram
+            </a>
+          </article>
+
+          <!-- Tier 3 (Popular) -->
+          <article class="price-card price-card--featured">
+            <span class="price-card__ribbon">Популярный</span>
+            <div class="price-card__head">
+              <p class="price-card__label">Максимум конверсии</p>
+              <h3 class="price-card__title">Пакет «Под ключ»</h3>
+              <div class="price-card__price">
+                <span class="price-card__from">от</span>
+                <span class="price-card__amount" data-price-kzt="36 000 ₸" data-price-crypto="65 USDT">36 000 ₸</span>
+              </div>
+            </div>
+
+            <ul class="price-card__features">
+              <li>Серия до 5 слайдов карточки или 5 превью</li>
+              <li>A/B-вариант главной обложки для теста CTR</li>
+              <li>Приоритетное выполнение и связь в чате</li>
+              <li>Исходники и быстрая адаптация под акции</li>
+            </ul>
+
+            <a
+              href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%98%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D1%83%D0%B5%D1%82%20%D1%82%D0%B0%D1%80%D0%B8%D1%84%20%C2%AB%D0%9F%D0%B0%D0%BA%D0%B5%D1%82%20%C2%AB%D0%9F%D0%BE%D0%B4%20%D0%BA%D0%BB%D1%8E%D1%87%C2%BB%C2%BB%20(%D0%BE%D1%82%2036%20000%20%E2%82%B8%2C%20%D0%BE%D0%BF%D0%BB%D0%B0%D1%82%D0%B0%20%D0%B2%20%D1%82%D0%B5%D0%BD%D0%B3%D0%B5)."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn--primary price-card__btn"
+              data-tariff-name="Пакет «Под ключ»"
+            >
+              Заказать в Telegram
+            </a>
+          </article>
+        </div>
+
+        <p class="payment-note">
+          <span class="payment-note__badge">Оплата</span>
+          <span>Перевод в тенге (<strong>Kaspi / Halyk</strong>) или криптовалюта (<strong>USDT TRC-20 / TON / BTC</strong>)</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="section section--cta">
+      <div class="container">
+        <div class="cta-banner">
+          <div class="cta-banner__glow" aria-hidden="true"></div>
+          <div class="cta-banner__content">
+            <p class="section__kicker">Бесплатный мини-разбор</p>
+            <h2 class="cta-banner__title">Пришлите ссылку на товар или видео</h2>
+            <p class="cta-banner__text">
+              Посмотрю текущую обложку, подскажу 2–3 точки роста CTR и назову точную стоимость и сроки за 10 минут.
+            </p>
+          </div>
+          <a
+            href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%BF%D0%BE%D0%BB%D1%83%D1%87%D0%B8%D1%82%D1%8C%20%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80%20%D1%82%D0%B5%D0%BA%D1%83%D1%89%D0%B5%D0%B9%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B2%D1%8C%D1%8E."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn--primary btn--lg cta-banner__btn"
+            data-tg-message="Привет! Хочу получить разбор текущей карточки или превью."
+          >
+            <svg class="icon-tg" viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+              <path d="M21.4 4.2L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 11-6.9c.5-.3 1-.1.6.2l-8.9 8-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.3-1.5z" fill="currentColor"/>
+            </svg>
+            <span>Написать @ogyto в Telegram</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#top" class="logo">
+        <span class="logo__dot" aria-hidden="true"></span>
+        <span>ogyto<span class="logo__accent">.market</span></span>
+      </a>
+
+      <p class="footer__copy">© 2026 ogyto.market — дизайн карточек WB/Ozon и превью YouTube</p>
+
+      <a
+        href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20ogyto.market."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="footer__link"
+        data-tg-message="Привет! Пишу с сайта ogyto.market."
+      >
+        @ogyto
+      </a>
+    </div>
+  </footer>
+
+  <!-- Floating Telegram Button -->
+  <a
+    href="https://t.me/ogyto?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82!%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BA%D0%B0%D0%B7%D0%B0%D1%82%D1%8C%20%D0%B4%D0%B8%D0%B7%D0%B0%D0%B9%D0%BD%20%D0%BA%D0%B0%D1%80%D1%82%D0%BE%D1%87%D0%BA%D0%B8%20%D0%B8%D0%BB%D0%B8%20%D0%BF%D1%80%D0%B5%D0%B2%D1%8C%D1%8E."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="tg-fab"
+    aria-label="Написать в Telegram @ogyto"
+    data-tg-message="Привет! Хочу заказать дизайн карточки или превью."
+  >
+    <span class="tg-fab__pulse" aria-hidden="true"></span>
+    <svg viewBox="0 0 24 24" width="26" height="26" fill="none" aria-hidden="true">
+      <path d="M21.4 4.2L2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.7 1.5 11-6.9c.5-.3 1-.1.6.2l-8.9 8-.3 4.8c.5 0 .7-.2 1-.5l2.3-2.2 4.8 3.5c.9.5 1.5.2 1.7-.8l3.1-14.8c.3-1.3-.5-1.9-1.3-1.5z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
